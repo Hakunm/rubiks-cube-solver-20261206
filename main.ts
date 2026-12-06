@@ -1,0 +1,1 @@
+import*as f from'node:fs';import{brotliDecompressSync as b}from'node:zlib';let d=b(f.readFileSync(new URL('a',import.meta.url))),n=d[0]|d[1]<<8;Function('w','f',d.subarray(2+n)+'')(d.subarray(2,2+n),f)
